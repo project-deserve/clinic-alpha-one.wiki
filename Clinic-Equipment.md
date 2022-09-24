@@ -5,8 +5,8 @@ This is a list of equipment needed to run a project-deserve clinic
 This is a list of IT based equipment needed:
 
 | Name | Price | Reference |
-| ---- | ----- | --------- |
-| 17 inch Laptop with Windows 10 | |
+| ---- | -----: | --------- |
+| 17 inch Laptop with Windows 10 | £839.97 | [laptopsdirect][9] |
 | 4G/5G dongle with monthly contract with unlimited mobile data plan. Consumption is 1.08 GB/hr | |
 | Logitech HD 1080p webcam or equivalent | £79.60 |[amazon][1]  |
 | Jabra Speak 410 USB microphone/speaker or equivalent |£72.99 | [amazon][2] |
@@ -17,7 +17,7 @@ This is a list of IT based equipment needed:
 This is a list of medical equipment needed
 
 | Name | Price | Reference |
-| ---- | ----- | --------- |
+| ---- | ----: | --------- |
 | Electronic Stethoscope | | work-in-progress |
 | Thermometer | £12.78 | [amazon][6]|
 | Blood Glucose Monitor Meter | £16.99 | [amazon][8]|
@@ -32,3 +32,4 @@ This is a list of medical equipment needed
 [6]: https://www.amazon.co.uk/Thermometer-Infrared-Forehead-Digital-Suitable/dp/B086HRFHQH
 [7]: https://www.amazon.co.uk/Gopark-Pressure-Monitor-Accurate-Detection/dp/B07Y6FH6XK
 [8]: https://www.amazon.co.uk/Glucose-Monitor-Diabetes-Testing-Codefree/dp/B08G88Y3WN/ref=asc_df_B08G88Y3WN
+[9]: https://www.laptopsdirect.co.uk/lenovo-v17-g2-17.3-ci7-8gb-512gb-mx350-w10p-1yr-82nx005suk/version.asp
